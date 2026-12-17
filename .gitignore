@@ -1,0 +1,48 @@
+# Python
+backend/.venv/
+backend/__pycache__/
+backend/**/__pycache__/
+backend/sentinelx.db
+backend/uvicorn.log
+*.pyc
+
+# Node
+frontend/node_modules/
+frontend/dist/
+frontend/vite.log
+
+# Env
+frontend/.env
+frontend/.env.local
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Python test and runtime artifacts
+backend/.pytest_cache/
+backend/**/.pytest_cache/
+backend/**/__pycache__/
+backend/**/*.py[cod]
+
+# Local databases and SQLite sidecars
+backend/*.db
+backend/*.db-shm
+backend/*.db-wal
+backend/**/*.db
+backend/**/*.db-shm
+backend/**/*.db-wal
+
+# Environment files and secrets
+.env
+.env.*
+!.env.example
+frontend/.env
+frontend/.env.*
+!frontend/.env.example
+
+# Additional local logs
+*.log
+
+# Local Claude settings
+.claude/
